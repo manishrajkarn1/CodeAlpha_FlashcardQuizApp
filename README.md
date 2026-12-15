@@ -55,7 +55,7 @@ CodeAlpha_FlashcardQuizApp/
 ## Author
 
 **Manish**, B.Tech Artificial Intelligence student
-LinkedIn: <add your profile link>
+LinkedIn: <https://www.linkedin.com/in/manishraj-karn-6b7904361/>
 
 ## Acknowledgements
 
